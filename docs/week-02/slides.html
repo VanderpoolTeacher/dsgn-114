@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Week 2 slides &middot; DSGN 114</title>
+<link rel="stylesheet" href="../style.css?v=518163b1">
+</head>
+<body>
+<header class="bar">
+  <a class="home" href="../index.html"><b>DSGN 114</b> <span>Introduction to Graphic Design</span></a>
+</header>
+<main>
+<nav class="crumb"><a href="../index.html">All weeks</a><span>/</span><a href="index.html">Week 2</a><span>/</span><em>Slides</em></nav>
+<h1>Week 2 slides<span class="sub">Reading, and the principles</span></h1><p class="rvnote">What was on screen in class. Arrow keys or click to move.</p><div class="deckwrap" id="deckwrap"><div class="deck" id="deck" tabindex="0"><section class="slide"><div class="stext"><p class="sn">1 / 13</p><h2>Title</h2><div class="sbody"><p>DSGN 114 · Introduction to Graphic Design<br />
+<strong>Week 2 — Reading, and the principles</strong></p>
+</div></div></section>
+<section class="slide"><div class="stext"><p class="sn">2 / 13</p><h2>You already noticed these</h2><div class="sbody">
+
+<p>Everything you described last week has a name.</p>
+<p>You noticed first. <strong>That was the point.</strong></p>
+</div></div></section>
+<section class="slide"><div class="stext"><p class="sn">3 / 13</p><h2>Lesson outcomes</h2><div class="sbody">
+
+<p><strong>2.1</strong> Identify a design principle operating in a piece
+nobody has explained to you.<br />
+<strong>2.2</strong> State what a specific choice accomplishes, or what
+it costs.<br />
+<strong>2.3</strong> Use contrast, alignment and hierarchy so that a
+composition is read in the order you intend.<br />
+<strong>2.4</strong> Say which principle produced an effect in your own
+work.</p>
+</div></div></section>
+<section class="slide split"><div class="stext"><p class="sn">4 / 13</p><h2>Contrast</h2><div class="sbody">
+
+<p><strong>The thing that differs most is seen first.</strong></p>
+<p>Bigger among smaller. Dark among light. One angle among straight
+lines.</p>
+</div></div><div class="sfig"><img src="../assets/02-1-four-kinds-of-contrast.svg" alt="The same arrangement four times, with a different element made prominent by size, weight, colour and angle" loading="lazy"></div></section>
+<section class="slide"><div class="stext"><p class="sn">5 / 13</p><h2>Everything emphasised is nothing emphasised</h2><div class="sbody">
+
+<p>If three things are all the biggest, <strong>none of them is
+first.</strong></p>
+</div></div></section>
+<section class="slide split"><div class="stext"><p class="sn">6 / 13</p><h2>Alignment</h2><div class="sbody">
+
+<p>Share an edge, and you are read as <strong>related.</strong></p>
+<p>Alignment is a claim, not tidiness.</p>
+</div></div><div class="sfig"><img src="../assets/02-2-alignment-is-a-claim.svg" alt="Two arrangements of the same elements, one aligned deliberately and one where an accidental shared edge implies a false relationship" loading="lazy"></div></section>
+<section class="slide"><div class="stext"><p class="sn">7 / 13</p><h2>Hierarchy</h2><div class="sbody">
+
+<p>What gets read <strong>first, second, third.</strong></p>
+<p>Not a separate mechanism — it is what contrast and alignment
+<strong>build.</strong></p>
+</div></div></section>
+<section class="slide"><div class="stext"><p class="sn">8 / 13</p><h2>You cannot check your own</h2><div class="sbody">
+
+<p>Hand it to somebody. Ask what they read first.</p>
+<p><strong>You already know what it says.</strong> That is the
+problem.</p>
+</div></div></section>
+<section class="slide"><div class="stext"><p class="sn">9 / 13</p><h2>Proximity and repetition</h2><div class="sbody">
+
+<p><strong>Proximity</strong> — close together reads as belonging
+together. Stronger than boxes, lines or colour.<br />
+<strong>Repetition</strong> — a decision repeated becomes a system.</p>
+</div></div></section>
+<section class="slide"><div class="stext"><p class="sn">10 / 13</p><h2>Demo</h2><div class="sbody">
+
+</div></div></section>
+<section class="slide"><div class="stext"><p class="sn">11 / 13</p><h2>The removal test</h2><div class="sbody">
+
+<p>Write your analysis. <strong>Delete every design word.</strong></p>
+<p>If it still says the same thing, you described a reaction.</p>
+</div></div></section>
+<section class="slide"><div class="stext"><p class="sn">12 / 13</p><h2>Name a choice, say what it does</h2><div class="sbody">
+
+<p>"The date is set twice the size of everything else, <strong>so you
+know when before you know what.</strong>"</p>
+</div></div></section>
+<section class="slide"><div class="stext"><p class="sn">13 / 13</p><h2>Due</h2><div class="sbody">
+
+<p><strong>The analysis</strong> of an unfamiliar piece — this is
+project <strong>component D</strong>, 12%.<br />
+<strong>Your composition</strong>, with your account of which principle
+produced the reading it got.</p>
+<p>The account is what is graded. Not the composition.</p>
+</div></div></section></div><div class="dhud"><button type="button" id="prev">&larr; Back</button><span id="dcount"></span><span class="dright"><button type="button" id="fs">Full screen</button><button type="button" id="next">Next &rarr;</button></span></div></div>
+<script>
+(function(){
+  var d=document.getElementById('deck');
+  if(!d) return;
+  var s=[].slice.call(d.querySelectorAll('.slide')), i=0,
+      c=document.getElementById('dcount');
+  var pv=document.getElementById('prev'), nx=document.getElementById('next');
+  function show(n){ i=Math.max(0,Math.min(s.length-1,n));
+    s.forEach(function(el,k){el.classList.toggle('on',k===i);});
+    c.textContent=(i+1)+' / '+s.length;
+    pv.disabled=(i===0); nx.disabled=(i===s.length-1); }
+  document.addEventListener('keydown',function(e){
+    if(e.key==='ArrowRight'||e.key===' '){show(i+1);e.preventDefault();}
+    else if(e.key==='ArrowLeft'){show(i-1);e.preventDefault();}
+    else if(e.key==='Home'){show(0);e.preventDefault();}
+    else if(e.key==='End'){show(s.length-1);e.preventDefault();}});
+  d.addEventListener('click',function(){ if(i<s.length-1) show(i+1); });
+  document.getElementById('next').addEventListener('click',function(e){e.stopPropagation();show(i+1);});
+  document.getElementById('prev').addEventListener('click',function(e){e.stopPropagation();show(i-1);});
+  var wrap=document.getElementById('deckwrap'), fsb=document.getElementById('fs');
+  function inFS(){return document.fullscreenElement||document.webkitFullscreenElement;}
+  function paint(on){ wrap.classList.toggle('presenting',on);
+    document.body.classList.toggle('presenting',on);
+    fsb.textContent=on?'Exit full screen':'Full screen';
+    if(on) d.focus(); }
+  fsb.addEventListener('click',function(e){ e.stopPropagation();
+    var on=!wrap.classList.contains('presenting');
+    paint(on);
+    try{ if(on){ (wrap.requestFullscreen||wrap.webkitRequestFullscreen||function(){}).call(wrap); }
+         else if(inFS()){ (document.exitFullscreen||document.webkitExitFullscreen).call(document); } }
+    catch(err){}
+  });
+  ['fullscreenchange','webkitfullscreenchange'].forEach(function(ev){
+    document.addEventListener(ev,function(){ if(!inFS()) paint(false); });});
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'&&wrap.classList.contains('presenting')) paint(false);});
+  d.addEventListener('click',function(e){
+    var b=e.target.closest('.opt'); if(!b) return;
+    e.stopPropagation();
+    var box=b.closest('.check'), fb=box.querySelector('.qfb'),
+        ok=b.dataset.k===box.dataset.answer;
+    box.querySelectorAll('.opt').forEach(function(o){o.classList.remove('picked');});
+    b.classList.add('picked');
+    box.classList.toggle('right',ok); box.classList.toggle('wrong',!ok);
+    var t=b.dataset.fb.replace(/^(Right|Yes|Correct)[.,]?\s*/i,'');
+    fb.innerHTML='<b>'+(ok?'Yes.':'Not this one.')+'</b> '+t;
+  },true);
+  var x=null;
+  d.addEventListener('touchstart',function(e){x=e.changedTouches[0].clientX;},{passive:true});
+  d.addEventListener('touchend',function(e){ if(x===null)return;
+    var dx=e.changedTouches[0].clientX-x; if(Math.abs(dx)>45) show(dx<0?i+1:i-1); x=null;},{passive:true});
+  show(0);
+})();
+</script>
+
+</main>
+<footer>
+  <p>DSGN 114 &middot; Introduction to Graphic Design</p>
+  <p class="fine">Student materials, generated from course source.</p>
+</footer>
+</body>
+</html>

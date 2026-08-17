@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Week 7 slides &middot; DSGN 114</title>
+<link rel="stylesheet" href="../style.css?v=518163b1">
+</head>
+<body>
+<header class="bar">
+  <a class="home" href="../index.html"><b>DSGN 114</b> <span>Introduction to Graphic Design</span></a>
+</header>
+<main>
+<nav class="crumb"><a href="../index.html">All weeks</a><span>/</span><a href="index.html">Week 7</a><span>/</span><em>Slides</em></nav>
+<h1>Week 7 slides<span class="sub">Revised, and presented twice</span></h1><p class="rvnote">What was on screen in class. Arrow keys or click to move.</p><div class="deckwrap" id="deckwrap"><div class="deck" id="deck" tabindex="0"><section class="slide"><div class="stext"><p class="sn">1 / 11</p><h2>Title</h2><div class="sbody"><p>DSGN 114 · Introduction to Graphic Design<br />
+<strong>Week 7 — Revised, and presented twice</strong></p>
+</div></div></section>
+<section class="slide"><div class="stext"><p class="sn">2 / 11</p><h2>Today, then the rest</h2><div class="sbody">
+
+<p><strong>This session</strong> — revision closes. <strong>Hard
+stop.</strong><br />
+<strong>Session 2</strong> — studio presentations.<br />
+<strong>Session 3</strong> — client pitches.</p>
+</div></div></section>
+<section class="slide"><div class="stext"><p class="sn">3 / 11</p><h2>Lesson outcomes</h2><div class="sbody">
+
+<p><strong>7.1</strong> Trace a change in your work to the specific
+critique that caused it.<br />
+<strong>7.2</strong> Tell revision apart from polishing.<br />
+<strong>7.3</strong> State an intent clearly enough that somebody else
+can repeat it.<br />
+<strong>7.4</strong> State intent in terms of the client's problem, to
+an audience that does not share your vocabulary.</p>
+</div></div></section>
+<section class="slide"><div class="stext"><p class="sn">4 / 11</p><h2>The shift</h2><div class="sbody">
+
+<p>Six weeks of <strong>making.</strong></p>
+<p>This week: <strong>accounting for it.</strong></p>
+</div></div></section>
+<section class="slide"><div class="stext"><p class="sn">5 / 11</p><h2>Revision, or polishing</h2><div class="sbody">
+
+<p><strong>Polishing</strong> — tidier, nicer, more finished.<br />
+<strong>Revision</strong> — a named problem, and a change made because
+of it.</p>
+<p>Only one is assessed.</p>
+</div></div></section>
+<section class="slide"><div class="stext"><p class="sn">6 / 11</p><h2>What surprises people</h2><div class="sbody">
+
+<p>How much changed.</p>
+</div></div></section>
+<section class="slide"><div class="stext"><p class="sn">7 / 11</p><h2>A presentation puts two things in somebody&#x27;s head</h2><div class="sbody">
+
+<p><strong>Your intent</strong> — what you were trying to make
+happen.<br />
+<strong>Your process</strong> — what changed, and why.</p>
+<p>A tour of the finished work does neither.</p>
+</div></div></section>
+<section class="slide"><div class="stext"><p class="sn">8 / 11</p><h2>The check is on the audience</h2><div class="sbody">
+
+<p>Afterwards, <strong>somebody else</strong> is asked what you were
+trying to do.</p>
+<p>If they cannot say, it did not arrive.</p>
+</div></div></section>
+<section class="slide"><div class="stext"><p class="sn">9 / 11</p><h2>Demo</h2><div class="sbody">
+
+</div></div></section>
+<section class="slide split"><div class="stext"><p class="sn">10 / 11</p><h2>The client is not the studio</h2><div class="sbody">
+
+<p>Does not share your vocabulary.<br />
+Has not watched it develop.<br />
+<strong>Has a stake in whether it works.</strong></p>
+</div></div><div class="sfig"><img src="../assets/07-1-two-audiences.svg" alt="One piece of work presented two ways, once to peers using design vocabulary and once to a client in terms of their problem" loading="lazy"></div></section>
+<section class="slide"><div class="stext"><p class="sn">11 / 11</p><h2>Expect one practical question</h2><div class="sbody">
+
+<p>Where would this go? What does it cost to print?</p>
+<p><strong>Answer it.</strong> If you do not know, say so and say how
+you would find out.</p>
+</div></div></section></div><div class="dhud"><button type="button" id="prev">&larr; Back</button><span id="dcount"></span><span class="dright"><button type="button" id="fs">Full screen</button><button type="button" id="next">Next &rarr;</button></span></div></div>
+<script>
+(function(){
+  var d=document.getElementById('deck');
+  if(!d) return;
+  var s=[].slice.call(d.querySelectorAll('.slide')), i=0,
+      c=document.getElementById('dcount');
+  var pv=document.getElementById('prev'), nx=document.getElementById('next');
+  function show(n){ i=Math.max(0,Math.min(s.length-1,n));
+    s.forEach(function(el,k){el.classList.toggle('on',k===i);});
+    c.textContent=(i+1)+' / '+s.length;
+    pv.disabled=(i===0); nx.disabled=(i===s.length-1); }
+  document.addEventListener('keydown',function(e){
+    if(e.key==='ArrowRight'||e.key===' '){show(i+1);e.preventDefault();}
+    else if(e.key==='ArrowLeft'){show(i-1);e.preventDefault();}
+    else if(e.key==='Home'){show(0);e.preventDefault();}
+    else if(e.key==='End'){show(s.length-1);e.preventDefault();}});
+  d.addEventListener('click',function(){ if(i<s.length-1) show(i+1); });
+  document.getElementById('next').addEventListener('click',function(e){e.stopPropagation();show(i+1);});
+  document.getElementById('prev').addEventListener('click',function(e){e.stopPropagation();show(i-1);});
+  var wrap=document.getElementById('deckwrap'), fsb=document.getElementById('fs');
+  function inFS(){return document.fullscreenElement||document.webkitFullscreenElement;}
+  function paint(on){ wrap.classList.toggle('presenting',on);
+    document.body.classList.toggle('presenting',on);
+    fsb.textContent=on?'Exit full screen':'Full screen';
+    if(on) d.focus(); }
+  fsb.addEventListener('click',function(e){ e.stopPropagation();
+    var on=!wrap.classList.contains('presenting');
+    paint(on);
+    try{ if(on){ (wrap.requestFullscreen||wrap.webkitRequestFullscreen||function(){}).call(wrap); }
+         else if(inFS()){ (document.exitFullscreen||document.webkitExitFullscreen).call(document); } }
+    catch(err){}
+  });
+  ['fullscreenchange','webkitfullscreenchange'].forEach(function(ev){
+    document.addEventListener(ev,function(){ if(!inFS()) paint(false); });});
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'&&wrap.classList.contains('presenting')) paint(false);});
+  d.addEventListener('click',function(e){
+    var b=e.target.closest('.opt'); if(!b) return;
+    e.stopPropagation();
+    var box=b.closest('.check'), fb=box.querySelector('.qfb'),
+        ok=b.dataset.k===box.dataset.answer;
+    box.querySelectorAll('.opt').forEach(function(o){o.classList.remove('picked');});
+    b.classList.add('picked');
+    box.classList.toggle('right',ok); box.classList.toggle('wrong',!ok);
+    var t=b.dataset.fb.replace(/^(Right|Yes|Correct)[.,]?\s*/i,'');
+    fb.innerHTML='<b>'+(ok?'Yes.':'Not this one.')+'</b> '+t;
+  },true);
+  var x=null;
+  d.addEventListener('touchstart',function(e){x=e.changedTouches[0].clientX;},{passive:true});
+  d.addEventListener('touchend',function(e){ if(x===null)return;
+    var dx=e.changedTouches[0].clientX-x; if(Math.abs(dx)>45) show(dx<0?i+1:i-1); x=null;},{passive:true});
+  show(0);
+})();
+</script>
+
+</main>
+<footer>
+  <p>DSGN 114 &middot; Introduction to Graphic Design</p>
+  <p class="fine">Student materials, generated from course source.</p>
+</footer>
+</body>
+</html>

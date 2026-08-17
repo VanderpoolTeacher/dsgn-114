@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" width="900" height="470" role="img" aria-label="The same presentation board prepared two ways: a studio version opening with the making and using design vocabulary, and a client version of the same length opening with the client's problem and using none">
+  <title>One piece of work, presented two ways</title>
+  <rect width="900" height="470" fill="#ffffff"/>
+
+  <!-- ================= LEFT: studio ================= -->
+  <text x="228" y="44" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="11" letter-spacing="1.4" fill="#2f4f6b">TO THE STUDIO</text>
+  <text x="228" y="62" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#8b9199">peers · share the vocabulary</text>
+
+  <rect x="60" y="78" width="336" height="252" fill="#ffffff" stroke="#ced3ca" stroke-width="1"/>
+
+  <text x="80" y="106" font-family="system-ui, sans-serif" font-size="13.5" font-weight="600" fill="#2f4f6b">Opens with the making</text>
+  <text x="80" y="130" font-family="Charter, Georgia, serif" font-size="13" fill="#171a22">“I set the hierarchy in type alone first,</text>
+  <text x="80" y="148" font-family="Charter, Georgia, serif" font-size="13" fill="#171a22">which is why the weight contrast is</text>
+  <text x="80" y="166" font-family="Charter, Georgia, serif" font-size="13" fill="#171a22">carrying it rather than colour.”</text>
+
+  <text x="80" y="200" font-family="system-ui, sans-serif" font-size="13.5" font-weight="600" fill="#2f4f6b">Vocabulary used freely</text>
+  <g font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#2f4f6b">
+    <rect x="80"  y="212" width="60" height="19" fill="#eef2f6"/><text x="86"  y="225">hierarchy</text>
+    <rect x="146" y="212" width="46" height="19" fill="#eef2f6"/><text x="152" y="225">weight</text>
+    <rect x="198" y="212" width="66" height="19" fill="#eef2f6"/><text x="204" y="225">alignment</text>
+    <rect x="80"  y="236" width="52" height="19" fill="#eef2f6"/><text x="86"  y="249">transfer</text>
+    <rect x="138" y="236" width="40" height="19" fill="#eef2f6"/><text x="144" y="249">frame</text>
+    <rect x="184" y="236" width="74" height="19" fill="#eef2f6"/><text x="190" y="249">composition</text>
+  </g>
+
+  <text x="80" y="286" font-family="system-ui, sans-serif" font-size="13.5" font-weight="600" fill="#2f4f6b">The claim</text>
+  <text x="80" y="308" font-family="Charter, Georgia, serif" font-size="14" fill="#171a22">Here is what I did.</text>
+
+  <!-- ================= RIGHT: client ================= -->
+  <text x="672" y="44" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="11" letter-spacing="1.4" fill="#2f6b4f">TO THE CLIENT</text>
+  <text x="672" y="62" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#8b9199">does not · has a stake in whether it works</text>
+
+  <rect x="504" y="78" width="336" height="252" fill="#ffffff" stroke="#ced3ca" stroke-width="1"/>
+
+  <text x="524" y="106" font-family="system-ui, sans-serif" font-size="13.5" font-weight="600" fill="#2f6b4f">Opens with their problem</text>
+  <text x="524" y="130" font-family="Charter, Georgia, serif" font-size="13" fill="#171a22">“You told me people were turning up</text>
+  <text x="524" y="148" font-family="Charter, Georgia, serif" font-size="13" fill="#171a22">on the wrong days and going away</text>
+  <text x="524" y="166" font-family="Charter, Georgia, serif" font-size="13" fill="#171a22">again.”</text>
+
+  <text x="524" y="200" font-family="system-ui, sans-serif" font-size="13.5" font-weight="600" fill="#2f6b4f">Vocabulary dropped, not explained</text>
+  <g font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#c3c8cf">
+    <text x="524" y="225" text-decoration="line-through">hierarchy</text>
+    <text x="590" y="225" text-decoration="line-through">weight</text>
+    <text x="642" y="225" text-decoration="line-through">alignment</text>
+    <text x="524" y="249" text-decoration="line-through">transfer</text>
+    <text x="582" y="249" text-decoration="line-through">frame</text>
+    <text x="628" y="249" text-decoration="line-through">composition</text>
+  </g>
+  <text x="524" y="270" font-family="system-ui, sans-serif" font-size="11.5" fill="#2f6b4f">replaced by: the pavement · the phone number · the volunteers</text>
+
+  <text x="524" y="286" font-family="system-ui, sans-serif" font-size="13.5" font-weight="600" fill="#2f6b4f">The claim</text>
+  <text x="524" y="308" font-family="Charter, Georgia, serif" font-size="14" fill="#171a22">Here is what this does for you.</text>
+
+  <!-- ================= what does NOT change ================= -->
+  <rect x="60" y="352" width="780" height="46" fill="#f6f7f5" stroke="#e3e6e0" stroke-width="1"/>
+  <text x="80" y="372" font-family="ui-monospace, Menlo, monospace" font-size="10.5" letter-spacing="1.2" fill="#8b9199">UNCHANGED</text>
+  <text x="80" y="390" font-family="system-ui, sans-serif" font-size="13" fill="#565c66">The work · the decisions · the care taken in delivering it · <tspan font-weight="600" fill="#171a22">the length</tspan></text>
+
+  <text x="450" y="430" text-anchor="middle" font-family="Charter, Georgia, serif" font-size="19" fill="#171a22">The client version is not simpler. It is aimed at a different question.</text>
+  <text x="450" y="456" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" fill="#8b9199">A client version that is markedly shorter was reduced, not re-aimed — and that is the failure this pair exists to show.</text>
+</svg>
